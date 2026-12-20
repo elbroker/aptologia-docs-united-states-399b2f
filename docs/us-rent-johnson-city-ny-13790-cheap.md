@@ -1,0 +1,12 @@
+# 23 Cheap Apartments for Rent in ZIP 13790 (Johnson City area) Under $1,200
+
+> Cheap Apartments for Rent in ZIP 13790 (Johnson City area): 23 listings, from $880. Median $1,025/mo. Prices in USD per month. Figures from active listings,…
+
+## Data summary
+
+1. How many cheap apartments for rent in ZIP 13790 (Johnson City area) are there? 23 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of cheap apartments for rent in ZIP 13790 (Johnson City area)? There are 23 cheap apartments for rent in ZIP 13790 (Johnson City area) today. The median rent is $1,025 per month; 8 in 10 are between $930 and $1,200. Per sq ft: $1.69.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/johnson-city-ny/13790/cheap](https://www.aptologia.com/us/rent/johnson-city-ny/13790/cheap)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
